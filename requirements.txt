@@ -1,0 +1,11 @@
+openai
+anthropic
+textstat
+spacy
+pandas
+scipy
+matplotlib
+seaborn
+pdfplumber
+openpyxl
+requests
