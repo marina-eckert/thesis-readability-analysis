@@ -4,7 +4,7 @@ Bachelor thesis pipeline — Constructor University Bremen, 2026.
 
 ## Requirements
 
-pip install -r requirements.txt
+pip install -r requirements.txt  
 python -m spacy download en_core_web_sm
 
 ## Setup
@@ -16,7 +16,7 @@ python -m spacy download en_core_web_sm
 
 ## Usage
 
-python scripts/collect_llm.py
-python scripts/analyze.py
-python scripts/statistics.py
-python scripts/plot.py
+python scripts/collect_llm.py  
+python scripts/analyze.py  
+python scripts/statistics.py  
+python scripts/plot.py  
